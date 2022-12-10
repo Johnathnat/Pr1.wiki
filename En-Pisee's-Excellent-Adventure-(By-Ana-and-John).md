@@ -1,0 +1,99 @@
+## Synopsis
+En Pisee tells the player a story of them being a lone hero who slays a dragon to save a village.
+Choose linear path with multiple options with their own endings.
+
+## Features
+Text based adventure game
+Multiple choices
+Multiple endings
+Quick time events
+Held items that affect endings and options
+Multiple story paths
+
+## Steps and options
+
+1.	1. En Pisee introduces themselves and the game
+a.	Respond positively (OK!!)
+b.	Respond with insult and confusion (Wtf are you?)
+2.	2. En Pisee introduces the village and their story
+a.	Continue to insult En Pisee
+i.	En Pisee Tries to continue story. Repeats 5 times.
+1.	Player insults 5 times En Pisee gets upset and leaves (Insult Ending Achieved)
+2.	Player follows story (progress)
+b.	Pity the villagers (progress as normal)
+c.	Sympathise with villagers (progress as normal)
+d.	Look at them with disgust (En Pisee looks uncomfortable but progress)
+3.	3. Sets player up to pick their items (determines ending)
+a.	Hero Item (sword and shield)
+b.	Neutral Item (long sword)
+c.	Evil Item (dark dagger)
+d.	WTF item (lighter)
+4.	4. Venture out of village to first encounter. An old crone. Offering aid to the player.
+a.	Accept aid (receive potion of vitality and progress)
+i.	If chosen long sword: You are unsure if it had an effect.
+ii.	If chosen sword and shield: (stores for fight)
+b.	Ignore her (progress)
+c.	Berate her (she bestows a curse, you turn into a cactus, restart game or section)
+5.	5. Venture across river
+a.	Swim through (swept away by current, reset option)
+b.	Grab a nearby by person and use them to get across (sink and drown both, how would that have worked? Reset option)
+c.	Hop across rocks (slip and fall in, reset option)
+d.	Take the bridge (progress)
+6.	6. Find chest – Bomb encounter
+a.	Throw bomb
+b.	Hold on to bomb (kills player, reset option)
+c.	Give bomb to En Pisee (kills En Pisee, restart game or section)
+d.	Extinguish bomb (if lighter held)
+7.	7. Climb mountain
+a.	Scale unsafe cliffside (player dies, reset option)
+b.	Take the scenic route (progress)
+c.	Wait for a lift (loop option, will loop 5 times until En Pisee gets bored and makes the player walk to progress)
+8.	8. Carve through cave
+a.	Say hi to bats (trigger bat encounter)
+i.	Remain friendly (swarmed by 100 bats and killed, restart option)
+ii.	Run and hide (back to cave options without bat option)
+b.	Use weapon on broken wall (progress)
+c.	Walk through dangerous cave (killed by stilagtite? Stilagmite? The pointy ceiling things. Restart option)
+9.	9. Encounter dragon
+a.	Insult dragon (killed by lightening breath)
+b.	Challenge (initiate fight)
+c.	Drink potion (if sword and shield AND took potion)
+d.	Sneak up to dragon (able to sneak behind them)
+10.	10. Battle Dragon
+a.	Challenge
+i.	Dodge (progress)
+ii.	Charge (electrocuted, reset option)
+iii.	Dance (dragon looks confused, then electrocutes, reset option)
+iv.	It’s just a joke bro! (burnt alive, reset option)
+b.	Sneak (dragon raises their head)
+i.	Freeze (spotted by dragon, stepped on, reset option)
+ii.	Hide behind rocks (dragon resumes rest, progress)
+iii.	Say hi (eaten by dragon, reset option)
+11.	11. Battle Dragon Part 2
+a.	Challenge
+i.	Strike the dragon (progress)
+ii.	Dodge (near miss but progress)
+iii.	Leap (chomped, reset option)
+b.	Sneak
+i.	Lighter – Set alight to the dragon’s tail (kills dragon, sets off Evil or WTF ending depending on if player kept the bomb as well)
+ii.	Sneak to the belly of the beast (progress)
+iii.	Sneeze (dragon looks at you, says really and kills you, rest option).
+12.	12. Battle Dragon Part 3
+a.	Challenge
+i.	Leap into the maw of the beast (triggers good or hero ending depending upon weapon and if player chose the sword and shield AND drank the potion)
+ii.	Dodge (dragon catches on, kills you, reset option)
+iii.	Charge (killed by falling stalactite, dragon is surprised, reset option)
+b.	Sneak
+i.	Gut the dragon (evil ending)
+ii.	Tickle the dragon (dragon’s not ticklish, die from being crushed, reset option)
+iii.	Stab the dragon (wake up dragon, killed, reset option)
+13.	13. Ending
+a.	Hero ending – Sword + Shield AND drank potion(kill the dragon and survive, become hero for village and gain high status in realm)
+b.	Good ending – Sword + Sheild OR Long sword (kill the dragon but die in the process)
+c.	Pissed off En Pisee (achieved by continuously insulting En Pisee from start of game)
+d.	Evil ending – Dagger OR Lighter (kill the dragon but take their place and enslave village)
+e.	WTF ending – Lighter AND Held Bomb
+i.	kill the dragon, En Pisee tries to end game but player has 1 option to walk back to the village
+ii.	En Pisee is scared and tried to stop again, option to burn a villager appears, only option to progress
+iii.	Burn the villager, can use the held bombkill the village and then burn En Pisee to death)
+
