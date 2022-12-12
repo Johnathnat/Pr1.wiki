@@ -2,18 +2,27 @@
 The player is introduced to En Pisee who tells them a story where the player is a lone hero who slays a dragon to save a village.
 The story is linear path with multiple options for the player with their own endings. The player must pick the correct options to avoid death and reach one of the endings.
 
-## Inspriation
-Henry Stickman: Popular multichoice adventure game with multiple endings.
-
-Undertale: Small, story driven RPG with impactful, 4th wall breaking ending
-
 ## Features
-* Text based adventure game
+* Text-based adventure game
 * Multiple choices
 * Multiple endings
 * Quick time event boss fight
 * Held items that affect endings and options
 * Multiple story paths
+
+## Development
+
+### Game presentation
+The game is a text based adventure game. Due to the time limit and lack of experience making games, we thought a detailed text-based game would be best for us to develop. If we are able to develop a functioning game, we could look into possible visuals. One idea being using ASCII graphics instead of more detailed visuals. Tying into early, text-based games. 
+
+### Coding
+* Java: Since the game functions soley as a text-based game and Java being the language we have the most confidence with, we chose Java as our coding language. We do not need to worry about special graphics being displayed since this game is meant to be played via a console.
+* Function: The game uses a series of switch statements. Since the game functions via the user selecting from a range of prompts, using switches allows for consistent looping around a number of objects. Using if-else statements for the same function would result in nesting and messy code meaning it would be difficult to fix any issues that may arise. However, they can be used to see if a player has equiped a certain item for specific endings and options.
+
+### Inspriation
+Henry Stickman: Popular multichoice adventure game with multiple endings.
+
+Undertale: Small, story driven RPG with impactful, 4th wall breaking ending.
 
 ## Steps and options
 
