@@ -16,6 +16,9 @@ The story is linear path with multiple options for the player with their own end
 The game is a text based adventure game. Due to the time limit and lack of experience making games, we thought a detailed text-based game would be best for us to develop. If we are able to develop a functioning game, we could look into possible visuals. One idea being using ASCII graphics instead of more detailed visuals. Tying into early, text-based games. 
 
 ### Graphics potential
+
+
+
 When coming up with the game concept, we did develop a design for En Pisee. En Pisee is the narrator of the whole game. Describing the events to the player as if they were a Game Master in Dungeons and Dragons. En Pisee is a simple, little blob person. Easy to draw but able to be very expressive via their eyes and body language. The game is meant to have little else, design wise. Keeping it more of a thearte of the mind. Once again, reiterating that En Pisee is telling a story. The visuals work in tandem with the "WTF" ending since the game shows no graphics of the story, only En Pisee. Driving home a larger shock value when the "WTF" ending reaches its conclusion.
 
 ### Coding
