@@ -15,9 +15,9 @@ The story is linear path with multiple options for the player with their own end
 ### Game presentation
 The game is a text based adventure game. Due to the time limit and lack of experience making games, we thought a detailed text-based game would be best for us to develop. If we are able to develop a functioning game, we could look into possible visuals. One idea being using ASCII graphics instead of more detailed visuals. Tying into early, text-based games. 
 
+<img align="left" src="https://user-images.githubusercontent.com/114746439/207457247-9d405de4-d63f-4b31-8734-85d9e6a95b64.jpg" width="350" height="500" alt="En Pisee Concept Design">
+
 ### Graphics potential
-
-
 
 When coming up with the game concept, we did develop a design for En Pisee. En Pisee is the narrator of the whole game. Describing the events to the player as if they were a Game Master in Dungeons and Dragons. En Pisee is a simple, little blob person. Easy to draw but able to be very expressive via their eyes and body language. The game is meant to have little else, design wise. Keeping it more of a thearte of the mind. Once again, reiterating that En Pisee is telling a story. The visuals work in tandem with the "WTF" ending since the game shows no graphics of the story, only En Pisee. Driving home a larger shock value when the "WTF" ending reaches its conclusion.
 
@@ -25,23 +25,24 @@ When coming up with the game concept, we did develop a design for En Pisee. En P
 * Java: Since the game functions soley as a text-based game and Java being the language we have the most confidence with, we chose Java as our coding language. We do not need to worry about special graphics being displayed since this game is meant to be played via a console.
 * Function: The game uses a series of switch statements. Since the game functions via the user selecting from a range of prompts, using switches allows for consistent looping around a number of objects. Using if-else statements for the same function would result in nesting and messy code meaning it would be difficult to fix any issues that may arise. However, they can be used to see if a player has equiped a certain item for specific endings and options.
 
-
 ### Story
 The main story of the game is fairly basic. Player is the hero, they save the day, done. However, one of the endings is designed to be shocking. If the player gets the "WTF" ending. En Pisee narrates the whole game. However, they are also part of the game itself. Meaning, the player is able to kill both them and the world they created. It's mostly for shock value, but it can also be linked to players having a real impact on the characters they interact with in games. To drive home the shock value, when the player achieves the "WTF" ending, they are only presented with one choice. They cannot quit or pause. They no longer have other options. They can only progress the story when they achieve the "WTF" ending and kill En Pisee
-
 
 ### Early Development
 
 These are the early development notes for the game.
 
-![20221115_100650](https://user-images.githubusercontent.com/114746439/207451831-901350ef-6d7a-4585-93e6-3910f12aebb3.jpg)
+<img src="https://user-images.githubusercontent.com/114746439/207451831-901350ef-6d7a-4585-93e6-3910f12aebb3.jpg" width="400" height="325">
+
 This image shows some of the early concepts for the game. Including a possible design for En Pisee, the original four endings and some basic ideas on how the game could work. The "lost" ending was eventually merged with the "WTF" ending as it would be more impactful gameplay wise.
 
-![20221122_101552](https://user-images.githubusercontent.com/114746439/207451943-291744e8-a09f-47d8-8d28-bdbee269a840.jpg)
+<img src="https://user-images.githubusercontent.com/114746439/207451943-291744e8-a09f-47d8-8d28-bdbee269a840.jpg" width="250" height="400">
+
 This was the rough structure I had as an idea for how the multiple paths/ endings would work. Originally keeping a score and whatever the score the player got would determine the ending. In the end, we kept a more simplistic linear story path with multiple endings which depended upon the items and actions of the player with an additional route early in game. The joke bomb ending was later turned into a regular encounter.
 
-![20221122_103049](https://user-images.githubusercontent.com/114746439/207451948-732534db-3676-46c2-a519-27737248cd63.jpg)
-This is a brief write up of how I felt the code would look. Eventually, this was changed to various switch statements.
+<img src="https://user-images.githubusercontent.com/114746439/207451948-732534db-3676-46c2-a519-27737248cd63.jpg" width="200" height="400">
+
+This is a brief write up of how I felt the code structure would look. Eventually, this was changed to proper code with various switch statements.
 
 ### Inspriation
 Henry Stickman: Popular multichoice adventure game with multiple endings.
