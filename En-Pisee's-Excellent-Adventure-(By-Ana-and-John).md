@@ -17,7 +17,7 @@ The game is a text based adventure game. Due to the time limit and lack of exper
 
 ### Graphics potential
 
-![20221115_100650](https://user-images.githubusercontent.com/114746439/207451831-901350ef-6d7a-4585-93e6-3910f12aebb3.jpg)
+
 
 When coming up with the game concept, we did develop a design for En Pisee. En Pisee is the narrator of the whole game. Describing the events to the player as if they were a Game Master in Dungeons and Dragons. En Pisee is a simple, little blob person. Easy to draw but able to be very expressive via their eyes and body language. The game is meant to have little else, design wise. Keeping it more of a thearte of the mind. Once again, reiterating that En Pisee is telling a story. The visuals work in tandem with the "WTF" ending since the game shows no graphics of the story, only En Pisee. Driving home a larger shock value when the "WTF" ending reaches its conclusion.
 
@@ -40,9 +40,8 @@ This image shows some of the early concepts for the game. Including a possible d
 ![20221122_101552](https://user-images.githubusercontent.com/114746439/207451943-291744e8-a09f-47d8-8d28-bdbee269a840.jpg)
 This was the rough structure I had as an idea for how the multiple paths/ endings would work. Originally keeping a score and whatever the score the player got would determine the ending. In the end, we kept a more simplistic linear story path with multiple endings which depended upon the items and actions of the player with an additional route early in game. The joke bomb ending was later turned into a regular encounter.
 
-
-
-### Endings
+![20221122_103049](https://user-images.githubusercontent.com/114746439/207451948-732534db-3676-46c2-a519-27737248cd63.jpg)
+This is a brief write up of how I felt the code would look. Eventually, this was changed to various switch statements.
 
 ### Inspriation
 Henry Stickman: Popular multichoice adventure game with multiple endings.
