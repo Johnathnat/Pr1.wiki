@@ -22,6 +22,7 @@ When coming up with the game concept, we did develop a design for En Pisee. En P
 * Java: Since the game functions soley as a text-based game and Java being the language we have the most confidence with, we chose Java as our coding language. We do not need to worry about special graphics being displayed since this game is meant to be played via a console.
 * Function: The game uses a series of switch statements. Since the game functions via the user selecting from a range of prompts, using switches allows for consistent looping around a number of objects. Using if-else statements for the same function would result in nesting and messy code meaning it would be difficult to fix any issues that may arise. However, they can be used to see if a player has equiped a certain item for specific endings and options.
 
+
 ### Story
 The main story of the game is fairly basic. Player is the hero, they save the day, done. However, one of the endings is designed to be shocking. If the player gets the "WTF" ending. En Pisee narrates the whole game. However, they are also part of the game itself. Meaning, the player is able to kill both them and the world they created. It's mostly for shock value, but it can also be linked to players having a real impact on the characters they interact with in games. To drive home the shock value, when the player achieves the "WTF" ending, they are only presented with one choice. They cannot quit or pause. They no longer have other options. They can only progress the story when they achieve the "WTF" ending and kill En Pisee
 
