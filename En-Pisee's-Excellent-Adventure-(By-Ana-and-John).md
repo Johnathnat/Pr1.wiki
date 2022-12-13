@@ -37,6 +37,9 @@ These are the early development notes for the game.
 ![20221115_100650](https://user-images.githubusercontent.com/114746439/207451831-901350ef-6d7a-4585-93e6-3910f12aebb3.jpg)
 This image shows some of the early concepts for the game. Including a possible design for En Pisee, the original four endings and some basic ideas on how the game could work. The "lost" ending was eventually merged with the "WTF" ending as it would be more impactful gameplay wise.
 
+![20221122_101552](https://user-images.githubusercontent.com/114746439/207451943-291744e8-a09f-47d8-8d28-bdbee269a840.jpg)
+This was the rough structure I had as an idea for how the multiple paths/ endings would work. Originally keeping a score and whatever the score the player got would determine the ending. In the end, we kept a more simplistic linear story path with multiple endings which depended upon the items and actions of the player with an additional route early in game. The joke bomb ending was later turned into a regular encounter.
+
 
 
 ### Endings
