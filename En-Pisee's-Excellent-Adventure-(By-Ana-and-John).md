@@ -17,7 +17,7 @@ The game is a text based adventure game. Due to the time limit and lack of exper
 
 ### Graphics potential
 
-
+![20221115_100650](https://user-images.githubusercontent.com/114746439/207451831-901350ef-6d7a-4585-93e6-3910f12aebb3.jpg)
 
 When coming up with the game concept, we did develop a design for En Pisee. En Pisee is the narrator of the whole game. Describing the events to the player as if they were a Game Master in Dungeons and Dragons. En Pisee is a simple, little blob person. Easy to draw but able to be very expressive via their eyes and body language. The game is meant to have little else, design wise. Keeping it more of a thearte of the mind. Once again, reiterating that En Pisee is telling a story. The visuals work in tandem with the "WTF" ending since the game shows no graphics of the story, only En Pisee. Driving home a larger shock value when the "WTF" ending reaches its conclusion.
 
@@ -28,6 +28,16 @@ When coming up with the game concept, we did develop a design for En Pisee. En P
 
 ### Story
 The main story of the game is fairly basic. Player is the hero, they save the day, done. However, one of the endings is designed to be shocking. If the player gets the "WTF" ending. En Pisee narrates the whole game. However, they are also part of the game itself. Meaning, the player is able to kill both them and the world they created. It's mostly for shock value, but it can also be linked to players having a real impact on the characters they interact with in games. To drive home the shock value, when the player achieves the "WTF" ending, they are only presented with one choice. They cannot quit or pause. They no longer have other options. They can only progress the story when they achieve the "WTF" ending and kill En Pisee
+
+
+### Early Development
+
+These are the early development notes for the game.
+
+![20221115_100650](https://user-images.githubusercontent.com/114746439/207451831-901350ef-6d7a-4585-93e6-3910f12aebb3.jpg)
+This image shows some of the early concepts for the game. Including a possible design for En Pisee, the original four endings and some basic ideas on how the game could work. The "lost" ending was eventually merged with the "WTF" ending as it would be more impactful gameplay wise.
+
+
 
 ### Endings
 
