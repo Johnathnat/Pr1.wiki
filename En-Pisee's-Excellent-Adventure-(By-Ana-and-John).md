@@ -210,3 +210,6 @@ i.	kill the dragon, En Pisee tries to end game but player has 1 option to walk b
 ii.	En Pisee is scared and tried to stop again, option to burn a villager appears, only option to progress
 
 iii.	Burn the villager, can use the held bombkill the village and then burn En Pisee to death)
+
+## Flowchart of the story
+![](https://user-images.githubusercontent.com/114746425/207973912-d38a0045-5dd1-4460-a856-4078508c0e5c.png)
