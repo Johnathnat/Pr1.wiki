@@ -213,3 +213,5 @@ iii.	Burn the villager, can use the held bombkill the village and then burn En P
 
 ## Flowchart of the story
 ![](https://user-images.githubusercontent.com/114746425/207973912-d38a0045-5dd1-4460-a856-4078508c0e5c.png)
+### key
+<img src="https://user-images.githubusercontent.com/114746425/207976046-7d0c45c5-c849-4f97-a194-3f4fa07cacf0.png" width="400" height="440">
