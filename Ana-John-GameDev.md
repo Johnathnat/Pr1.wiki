@@ -1,3 +1,5 @@
+# En Pisees Excellent Adventure (By Ana and John)
+
 ## Synopsis
 The player is introduced to En Pisee who tells them a story where the player is a lone hero who slays a dragon to save a village.
 The story is linear path with multiple options for the player with their own endings. The player must pick the correct options to avoid death and reach one of the endings.
