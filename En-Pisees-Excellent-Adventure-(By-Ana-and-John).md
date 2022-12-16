@@ -3,12 +3,12 @@ The player is introduced to En Pisee who tells them a story where the player is 
 The story is linear path with multiple options for the player with their own endings. The player must pick the correct options to avoid death and reach one of the endings.
 
 ## Features
-* Text-based adventure game
-* Multiple choices
-* Multiple endings
-* Quick time event boss fight
-* Held items that affect endings and options
-* Multiple story paths
+1. Console-based adventure game: A player opens the game, text shows in the console describing the story and senarios they will encounter. The player then enters what they want to do into the console.
+2. Multiple choices: The player will be presented with a number of choices. Items, and reactions to encounters. The player gets the choose what reaction they wish to take and what items they pick up.
+3. Multiple endings: Depending upon the choices the player makes, they will get a different ending. If the player picks up a specific item, the ending will change. If the player makes specific choices, the ending will also change based upon said choices.
+4. Quick time event boss fight: One of the encounters is a boss fight. To add an element of challenge along side picking the correct options to win, their choices will be timed. If the player does not make a selection in time, they will lose.
+5. Held items that affect endings and options: As mentioned, the player's choices will affect the ending. This includes the items they select in game. In addition, certain items will present additional options for the player. If the player has not picked up those specific items, the choice will show but will not work. Encouraging replayability.
+6. Multiple story paths: As mentioned, the player's decisions will affect what ending they get. If a player picks certain choices in the correct way, they will unlock a different ending. Additionally, some of the choices will affect the path of the story. One option derailing the story for humour, and another option affecting the boss encounter.
 
 ## Development
 
